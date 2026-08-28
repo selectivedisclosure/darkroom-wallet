@@ -1,0 +1,5 @@
+# Every file needs review from the owner listed here before it can reach main.
+# The organization ruleset has "require code owner review" enabled; this file is
+# what gives that rule something to act on.
+
+* @iangregsondev
