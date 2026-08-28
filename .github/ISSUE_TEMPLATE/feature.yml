@@ -1,0 +1,37 @@
+name: Feature request
+description: Suggest a capability that does not exist yet.
+title: "feat: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: The problem you are trying to solve
+      description: >
+        Describe the situation you are stuck in, not the feature you have in mind. There may be a
+        better solution than the one you are picturing, or a way to do it already.
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What you would like to happen
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: What you have already tried or considered
+      description: Including why the existing options do not work for you.
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: contribution
+    attributes:
+      label: Contribution
+      options:
+        - label: I am willing to open a pull request for this
+          required: false

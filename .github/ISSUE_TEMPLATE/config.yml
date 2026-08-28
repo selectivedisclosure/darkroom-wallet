@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a security vulnerability
+    url: https://github.com/selectivedisclosure/darkroom-wallet/blob/main/SECURITY.md
+    about: Do not open a public issue for a security problem. Use the private route described here.
+  - name: How to get help
+    url: https://github.com/selectivedisclosure/darkroom-wallet/blob/main/SUPPORT.md
+    about: Where to ask a question, request a feature, or report a bug.
